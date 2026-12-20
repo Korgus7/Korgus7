@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Korgus
 
-<!--
-**Korgus7/Korgus7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Musician and hobby developer from Slovakia.
+I build apps that help me – and if they help me, they might help you too.
 
-Here are some ideas to get you started:
+My apps are free, mostly for Windows:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| App | What it does |
+|---|---|
+| [Doar](https://github.com/Korgus7/doar) | Simple email client – IMAP/SMTP, Gmail & Outlook sign-in, OpenPGP. No ads, no tracking. |
+| [Korgus Player](https://github.com/Korgus7/Korgus-Player) | Fast media browser – images, audio, video and file sorting in one app. |
+| [Korgus Sequencer](https://github.com/Korgus7/Korgus-Sequencer) | Music sequencer in the spirit of Cubase 1.0 – step sequencer, ASIO, VST3. |
+| [CamiNotes](https://github.com/Korgus7/cami-notes) | Offline-first notes for Windows and Android with end-to-end encryption. |
